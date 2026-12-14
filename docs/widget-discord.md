@@ -25,7 +25,7 @@ Dans `site/app.js`, rechercher l’identifiant actuel `828656939365957742` et re
 
 ### 3. Modifier l’invitation de secours
 
-Rechercher `https://discord.gg/DRcuhcj2JW` dans :
+Rechercher `https://discord.gg/Wq9necankd` dans :
 
 - `site/index.html` ;
 - `site/informations-legales/index.html`.

@@ -66,7 +66,7 @@ if (card) {
 
 const discordWidget = document.querySelector("#discord-widget");
 if (discordWidget) {
-  const inviteCode = "DRcuhcj2JW";
+  const inviteCode = "Wq9necankd";
   const count = document.querySelector("#discord-online-count");
   const message = document.querySelector("#discord-widget-message");
   const memberRange = document.querySelector("#discord-member-range");
